@@ -12,9 +12,9 @@ I build RPA automations and web systems for accounting operations at [Razonet Co
 - 🎓 **Education:** Computer Engineering student at Unoesc, Joaçaba, with a degree in Industrial Automation
 
 <p>
-  <a href="https://www.linkedin.com/in/davy-josias-scheuermann-921a411b7/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="34"></a>
-  <a href="mailto:davy.josias@gmail.com"><img src="./assets/gmail.svg" alt="Gmail" height="34"></a>
-  <a href="https://www.instagram.com/davy.josias"><img src="./assets/instagram.svg" alt="Instagram" height="34"></a>
+  <a href="https://www.linkedin.com/in/davy-josias-scheuermann-921a411b7/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="44"></a>
+  <a href="mailto:davy.josias@gmail.com"><img src="./assets/gmail.svg" alt="Gmail" height="44"></a>
+  <a href="https://www.instagram.com/davy.josias"><img src="./assets/instagram.svg" alt="Instagram" height="44"></a>
 </p>
 
 ## Tech
@@ -22,19 +22,19 @@ I build RPA automations and web systems for accounting operations at [Razonet Co
 **Main stack**
 
 <p>
-  <img src="./assets/tech/uipath.svg" alt="UiPath" height="36">
-  <img src="./assets/tech/ruby.svg" alt="Ruby" height="36">
-  <img src="./assets/tech/rubyonrails.svg" alt="Ruby on Rails" height="36">
+  <img src="./assets/tech/uipath.svg" alt="UiPath" height="46">
+  <img src="./assets/tech/ruby.svg" alt="Ruby" height="46">
+  <img src="./assets/tech/rubyonrails.svg" alt="Ruby on Rails" height="46">
 </p>
 
 **Also in my projects**
 
 <p>
-  <img src="./assets/tech/javascript.svg" alt="JavaScript" height="36">
-  <img src="./assets/tech/postgresql.svg" alt="PostgreSQL" height="36">
-  <img src="./assets/tech/python.svg" alt="Python" height="36">
-  <img src="./assets/tech/openjdk.svg" alt="Java" height="36">
-  <img src="./assets/tech/git.svg" alt="Git" height="36">
+  <img src="./assets/tech/javascript.svg" alt="JavaScript" height="46">
+  <img src="./assets/tech/postgresql.svg" alt="PostgreSQL" height="46">
+  <img src="./assets/tech/python.svg" alt="Python" height="46">
+  <img src="./assets/tech/openjdk.svg" alt="Java" height="46">
+  <img src="./assets/tech/git.svg" alt="Git" height="46">
 </p>
 
 ## Projects
