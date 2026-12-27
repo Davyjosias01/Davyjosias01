@@ -13,7 +13,7 @@ I build RPA automations and web systems for accounting operations at [Razonet Co
 
 <p>
   <a href="https://www.linkedin.com/in/davy-josias-scheuermann-921a411b7/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="44"></a>
-  <a href="mailto:davy.josias@gmail.com"><img src="./assets/gmail.svg" alt="Gmail" height="44"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=davy.josias@gmail.com"><img src="./assets/gmail.svg" alt="Gmail" height="44"></a>
   <a href="https://www.instagram.com/davy.josias"><img src="./assets/instagram.svg" alt="Instagram" height="44"></a>
 </p>
 
