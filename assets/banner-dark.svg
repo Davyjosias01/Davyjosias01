@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-labelledby="t" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Davy Josias, RPA and Ruby Developer</title>
+<style>.d{animation:m 4s ease-in-out infinite}@keyframes m{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(204px);opacity:0}}@media (prefers-reduced-motion:reduce){.d{animation:none;opacity:0}}</style>
+<rect x=".75" y=".75" width="838.5" height="218.5" rx="16" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
+<text x="48" y="103" font-size="50" font-weight="700" letter-spacing="-1" fill="#f0f6fc">Davy Josias</text>
+<text x="48" y="146" font-size="25" fill="#9198a1"><tspan fill="#ff7a50" font-weight="600">RPA</tspan> &amp; <tspan fill="#ff7b72" font-weight="600">Ruby</tspan> Developer</text>
+<path d="M556 110h38M658 110h38" stroke="#3d444d" stroke-width="2"/>
+<circle class="d" cx="524" cy="110" r="5" fill="#ff7a50"/>
+<rect x="492" y="78" width="64" height="64" rx="14" fill="#0d1117" stroke="#3d444d" stroke-width="1.5"/><g fill="none" stroke="#9198a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(508 94)"><path d="M7 2h12l7 7v21H7zM19 2v7h7M12 17h9M12 23h9"/></g><text x="524" y="166" text-anchor="middle" font-size="14" fill="#9198a1">Input</text>
+<rect x="594" y="78" width="64" height="64" rx="14" fill="#0d1117" stroke="#3d444d" stroke-width="1.5"/><g fill="none" stroke="#ff7a50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(610 94)"><rect x="4" y="10" width="24" height="18" rx="5"/><path d="M16 10V4M12 18v2M20 18v2M1 17v4M31 17v4"/></g><text x="626" y="166" text-anchor="middle" font-size="14" fill="#9198a1">Robot</text>
+<rect x="696" y="78" width="64" height="64" rx="14" fill="#0d1117" stroke="#3d444d" stroke-width="1.5"/><g fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(712 94)"><circle cx="16" cy="16" r="13"/><path d="M10 16l4.5 4.5L22 12"/></g><text x="728" y="166" text-anchor="middle" font-size="14" fill="#9198a1">Done</text>
+</svg>

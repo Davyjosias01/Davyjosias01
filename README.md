@@ -1,25 +1,54 @@
-## Hi there, I'm Davy Josias 👋
-
-**RPA Developer (UiPath)** and **Ruby Developer** at [Razonet Contabilidade Digital](https://www.razonet.com.br/)
-
-- 🤖 I build RPA automations with UiPath
-- 💎 I develop web systems with Ruby
-- 💻 Computer Engineering student at Unoesc, Joaçaba
-- 🏭 Degree in Industrial Automation
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/davy-josias-scheuermann-921a411b7/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="32%"></a>
-  <a href="https://www.instagram.com/davy.josias"><img src="./assets/instagram.svg" alt="Instagram" width="32%"></a>
-  <a href="mailto:davy.josias@gmail.com"><img src="./assets/gmail.svg" alt="Gmail" width="32%"></a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Davy Josias, RPA and Ruby Developer" width="100%">
+</picture>
 </p>
 
-### Tech
+I build RPA automations and web systems for accounting operations at [Razonet Contabilidade Digital](https://www.razonet.com.br/), in Brazil.
 
-<img src="./assets/tech.svg" alt="UiPath, Ruby, Rails, Python" width="100%">
+- 🤖 **Automation:** UiPath robots for tax and accounting routines
+- 💎 **Web:** Ruby on Rails applications and API integrations
+- 🎓 **Education:** Computer Engineering student at Unoesc, Joaçaba, with a degree in Industrial Automation
 
-### Stats
+<p>
+  <a href="https://www.linkedin.com/in/davy-josias-scheuermann-921a411b7/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="34"></a>
+  <a href="mailto:davy.josias@gmail.com"><img src="./assets/gmail.svg" alt="Gmail" height="34"></a>
+  <a href="https://www.instagram.com/davy.josias"><img src="./assets/instagram.svg" alt="Instagram" height="34"></a>
+</p>
 
-<p align="center">
+## Tech
+
+**Main stack**
+
+<p>
+  <img src="./assets/tech/uipath.svg" alt="UiPath" height="36">
+  <img src="./assets/tech/ruby.svg" alt="Ruby" height="36">
+  <img src="./assets/tech/rubyonrails.svg" alt="Ruby on Rails" height="36">
+</p>
+
+**Also in my projects**
+
+<p>
+  <img src="./assets/tech/javascript.svg" alt="JavaScript" height="36">
+  <img src="./assets/tech/postgresql.svg" alt="PostgreSQL" height="36">
+  <img src="./assets/tech/python.svg" alt="Python" height="36">
+  <img src="./assets/tech/openjdk.svg" alt="Java" height="36">
+  <img src="./assets/tech/git.svg" alt="Git" height="36">
+</p>
+
+## Projects
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [**Integrador**](https://github.com/Davyjosias01/Integrador) | Finds companies by tax obligation through Razonet's back-office API and marks them as integrated | Rails, HTTParty |
+| [**CadastroDeEnderecos**](https://github.com/Davyjosias01/CadastroDeEnderecos) | Registers clients and their addresses, with user login and a JSON API | Rails, PostgreSQL, Devise |
+| [**voluta**](https://github.com/Davyjosias01/voluta) | Website and task system for a wedding company, in development | Rails, PostgreSQL |
+| [**blogstrap**](https://github.com/Davyjosias01/blogstrap) | Blog with article publishing and editing | Rails, SCSS |
+
+## GitHub activity
+
+<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
     <img src="./profile/stats.svg" alt="GitHub stats" height="165">
